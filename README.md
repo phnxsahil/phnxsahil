@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Sahil Sharma, AI product builder" width="100%" />
+<picture><source media="(max-width: 600px)" srcset="assets/card-miryn.svg"><img src="assets/banner.svg" alt="Sahil Sharma, AI product builder" width="100%" /></picture>
 
 <table width="100%">
 <tr>
