@@ -11,10 +11,10 @@
 </tr>
 <tr>
 <td colspan="2" rowspan="3" valign="top"><picture><source media="(max-width: 600px)" srcset="assets/m-stack.svg"><img src="assets/stack.svg" alt="Python, TypeScript, JavaScript, SQL, LangGraph, RAG, pgvector, FastAPI, PostgreSQL, Redis, Celery, Next.js, React, Vite, Flutter, Docker, GCP, Vercel, Render, Git" width="100%" /></picture></td>
-<td valign="top"><a href="https://sharmasahil.me/"><picture><source media="(max-width: 600px)" srcset="assets/m-link-site-2.svg"><img src="assets/link-site.svg" alt="Portfolio" width="100%" /></picture></a></td>
+<td valign="top"><a href="https://sharmasahil.me/"><picture><source media="(max-width: 600px)" srcset="assets/m-link-site-3.svg"><img src="assets/link-site.svg" alt="Portfolio" width="100%" /></picture></a></td>
 </tr>
-<tr><td valign="top"><a href="https://www.linkedin.com/in/sahil-sharma-5a3715270"><picture><source media="(max-width: 600px)" srcset="assets/m-link-linkedin-2.svg"><img src="assets/link-linkedin.svg" alt="LinkedIn" width="100%" /></picture></a></td></tr>
-<tr><td valign="top"><a href="https://medium.com/@blowmymindy"><picture><source media="(max-width: 600px)" srcset="assets/m-link-medium-2.svg"><img src="assets/link-medium.svg" alt="Medium" width="100%" /></picture></a></td></tr>
+<tr><td valign="top"><a href="https://www.linkedin.com/in/sahil-sharma-5a3715270"><picture><source media="(max-width: 600px)" srcset="assets/m-link-linkedin-3.svg"><img src="assets/link-linkedin.svg" alt="LinkedIn" width="100%" /></picture></a></td></tr>
+<tr><td valign="top"><a href="https://medium.com/@blowmymindy"><picture><source media="(max-width: 600px)" srcset="assets/m-link-medium-3.svg"><img src="assets/link-medium.svg" alt="Medium" width="100%" /></picture></a></td></tr>
 </table>
 
 [![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=phnxsahil&theme=0)](https://git-wrapped.com/profiles/phnxsahil)
